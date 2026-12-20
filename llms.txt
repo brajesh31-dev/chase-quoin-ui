@@ -1,0 +1,10 @@
+# Chase & Quoin UI
+
+A five-component original letterpress workbench with no runtime dependencies.
+- README.md: packages and usage
+- docs/CHOREOGRAPHY.md: interaction and accessibility contracts
+- registry.json and r/<slug>.json: direct source registry
+- <slug>/<slug>.js: one standalone browser element
+- <slug>/index.html: full interactive preview
+
+Slugs: register-chase, ink-knife, feed-gauge, frisket-fold, proof-flip.
