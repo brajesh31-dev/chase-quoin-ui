@@ -1,0 +1,77 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "chase-quoin-ui",
+  "homepage": "https://brajesh31-dev.github.io/chase-quoin-ui/",
+  "items": [
+    {
+      "name": "register-chase",
+      "type": "registry:file",
+      "title": "Register Chase",
+      "description": "Move and align a paper proof on two independent axes.",
+      "author": "Brajesh Kumar",
+      "files": [
+        {
+          "path": "register-chase/register-chase.js",
+          "type": "registry:file",
+          "target": "~/public/chase/register-chase.js"
+        }
+      ]
+    },
+    {
+      "name": "ink-knife",
+      "type": "registry:file",
+      "title": "Ink Knife",
+      "description": "Spread a measured charge across the ink slab.",
+      "author": "Brajesh Kumar",
+      "files": [
+        {
+          "path": "ink-knife/ink-knife.js",
+          "type": "registry:file",
+          "target": "~/public/chase/ink-knife.js"
+        }
+      ]
+    },
+    {
+      "name": "feed-gauge",
+      "type": "registry:file",
+      "title": "Feed Gauge",
+      "description": "Change the feeder stop one point at a time.",
+      "author": "Brajesh Kumar",
+      "files": [
+        {
+          "path": "feed-gauge/feed-gauge.js",
+          "type": "registry:file",
+          "target": "~/public/chase/feed-gauge.js"
+        }
+      ]
+    },
+    {
+      "name": "frisket-fold",
+      "type": "registry:file",
+      "title": "Frisket Fold",
+      "description": "Lift a hinged press frame to inspect the type window.",
+      "author": "Brajesh Kumar",
+      "files": [
+        {
+          "path": "frisket-fold/frisket-fold.js",
+          "type": "registry:file",
+          "target": "~/public/chase/frisket-fold.js"
+        }
+      ]
+    },
+    {
+      "name": "proof-flip",
+      "type": "registry:file",
+      "title": "Proof Flip",
+      "description": "Flip the cover to compare offset and aligned impressions.",
+      "author": "Brajesh Kumar",
+      "files": [
+        {
+          "path": "proof-flip/proof-flip.js",
+          "type": "registry:file",
+          "target": "~/public/chase/proof-flip.js"
+        }
+      ]
+    }
+  ]
+}
