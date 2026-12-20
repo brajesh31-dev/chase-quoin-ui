@@ -1,0 +1,12 @@
+{
+  "scope": "all-five",
+  "version": "1.0.0",
+  "verified_ref": "dbf686e02f19e13f7da12125f22752265e1a95e3",
+  "merged_branches": [
+    {
+      "branch": "verified-pressroom-kit",
+      "sha": "4399dba1d85d0b5eac850d9547d858f97b33a014",
+      "pr": 1
+    }
+  ]
+}
